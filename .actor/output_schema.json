@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Extracted Website Contacts",
+  "properties": {
+    "contacts": {
+      "type": "string",
+      "title": "Extracted Contacts Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

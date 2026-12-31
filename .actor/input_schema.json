@@ -1,0 +1,74 @@
+{
+  "title": "Website Contact, Email, Phone & Social Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Website URLs",
+      "type": "array",
+      "description": "List of website URLs or domains to extract contact details from.",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://apify.com"
+        },
+        {
+          "url": "https://www.python.org"
+        },
+        {
+          "url": "https://fastapi.tiangolo.com"
+        }
+      ],
+      "default": [
+        {
+          "url": "https://apify.com"
+        },
+        {
+          "url": "https://www.python.org"
+        },
+        {
+          "url": "https://fastapi.tiangolo.com"
+        }
+      ]
+    },
+    "maxPagesPerSite": {
+      "title": "Max Pages Per Website",
+      "type": "integer",
+      "description": "Maximum number of pages to fetch per website (homepage plus auto-discovered contact/about/team/legal pages).",
+      "default": 4,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "includeObfuscatedEmails": {
+      "title": "Decode Obfuscated Emails",
+      "type": "boolean",
+      "description": "Also detect obfuscated emails like 'hello [at] company [dot] com' or 'hello(at)company(dot)com'.",
+      "default": true
+    },
+    "excludeNoiseEmails": {
+      "title": "Filter Noise & Tracking Emails",
+      "type": "boolean",
+      "description": "Filter out common false-positive or tracking emails (e.g., sentry.io, wixpress.com, example.com, image asset filenames).",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Number of websites to process concurrently.",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 25
+    },
+    "requestTimeoutSecs": {
+      "title": "Request Timeout (Seconds)",
+      "type": "integer",
+      "description": "HTTP request timeout per page in seconds.",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 60
+    }
+  },
+  "required": [
+    "startUrls"
+  ]
+}

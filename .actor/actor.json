@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "website-contact-extractor",
+  "title": "Website Contact, Email, Phone & Social Extractor",
+  "description": "Fast pure-HTTP extractor for business emails, phone numbers, social media profiles, and Schema.org contact details from any list of websites. Automatically discovers /contact, /about, and /team pages — runs in 512 MB RAM with no browser overhead.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-empty",
+    "generatedBy": "Grok Bot"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

@@ -1,0 +1,68 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Extracted Contacts",
+      "transformation": {
+        "fields": [
+          "domain",
+          "finalUrl",
+          "primaryEmail",
+          "emailCount",
+          "phoneCount",
+          "socialCount",
+          "organizationName",
+          "pagesCrawledCount",
+          "httpStatus",
+          "fetchedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "finalUrl": {
+            "label": "URL",
+            "format": "link"
+          },
+          "primaryEmail": {
+            "label": "Primary Email",
+            "format": "text"
+          },
+          "emailCount": {
+            "label": "Emails",
+            "format": "number"
+          },
+          "phoneCount": {
+            "label": "Phones",
+            "format": "number"
+          },
+          "socialCount": {
+            "label": "Social Links",
+            "format": "number"
+          },
+          "organizationName": {
+            "label": "Organization",
+            "format": "text"
+          },
+          "pagesCrawledCount": {
+            "label": "Pages",
+            "format": "number"
+          },
+          "httpStatus": {
+            "label": "HTTP",
+            "format": "number"
+          },
+          "fetchedAt": {
+            "label": "Fetched At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}
